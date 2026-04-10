@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitobxon - Onlayn kutubxona</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-book-open"></i>
+            <span>Kitobxon</span>
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Kitob, muallif yoki janr qidiring...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Bosh sahifa</a></li>
+                <li><a href="#">Kitoblar</a></li>
+                <li><a href="#">Audiolar</a></li>
+                <li><a href="#">Mening kutubxonam</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <button class="login">Kirish</button>
+            <button class="register">Ro'yxatdan o'tish</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Eng katta onlayn kutubxona</h1>
+            <p>Minglab kitoblar, audiolar va maqolalar bir necha klikda</p>
+            <div class="hero-btns">
+                <button class="explore">Kashf qilish</button>
+                <button class="listen"><i class="fas fa-headphones"></i> Tinglash</button>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section class="categories">
+            <h2>Janrlar</h2>
+            <div class="cat-grid">
+                <div class="cat-card"><i class="fas fa-dragon"></i><span>Fantastika</span></div>
+                <div class="cat-card"><i class="fas fa-heart"></i><span>Romantika</span></div>
+                <div class="cat-card"><i class="fas fa-mask"></i><span>Detektiv</span></div>
+                <div class="cat-card"><i class="fas fa-rocket"></i><span>Sarguzasht</span></div>
+                <div class="cat-card"><i class="fas fa-history"></i><span>Tarixiy</span></div>
+                <div class="cat-card"><i class="fas fa-brain"></i><span>Psixologiya</span></div>
+            </div>
+        </section>
+
+        <section class="books-section">
+            <div class="section-header">
+                <h2>Ommabop kitoblar</h2>
+                <a href="#">Barchasini ko'rish <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="books-grid">
+                <div class="book-card">
+                    <img src="https://picsum.photos/200/300?random=1" alt="Book">
+                    <div class="book-info">
+                        <h3>Yulduzlar saltanati</h3>
+                        <p class="author">Aziz Nazarov</p>
+                        <div class="rating"><i class="fas fa-star"></i> 4.8</div>
+                        <span class="tag">Fantastika</span>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <img src="https://picsum.photos/200/300?random=2" alt="Book">
+                    <div class="book-info">
+                        <h3>Sirli qadamlar</h3>
+                        <p class="author">Malika Toxirova</p>
+                        <div class="rating"><i class="fas fa-star"></i> 4.5</div>
+                        <span class="tag">Detektiv</span>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <img src="https://picsum.photos/200/300?random=3" alt="Book">
+                    <div class="book-info">
+                        <h3>Bolalik xotiralari</h3>
+                        <p class="author">Bahodir Karimov</p>
+                        <div class="rating"><i class="fas fa-star"></i> 4.9</div>
+                        <span class="tag">Tarixiy</span>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <img src="https://picsum.photos/200/300?random=4" alt="Book">
+                    <div class="book-info">
+                        <h3>Qalb bo'shlig'i</h3>
+                        <p class="author">Nilufar Saidova</p>
+                        <div class="rating"><i class="fas fa-star"></i> 4.6</div>
+                        <span class="tag">Romantika</span>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <img src="https://picsum.photos/200/300?random=5" alt="Book">
+                    <div class="book-info">
+                        <h3>Kod 777</h3>
+                        <p class="author">Sardor Aliyev</p>
+                        <div class="rating"><i class="fas fa-star"></i> 4.7</div>
+                        <span class="tag">Sarguzasht</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="audiobooks">
+            <div class="section-header">
+                <h2>Audio kitoblar</h2>
+            </div>
+            <div class="audio-grid">
+                <div class="audio-card">
+                    <div class="audio-icon"><i class="fas fa-headphones"></i></div>
+                    <h3>Yo'qolgan vaqt</h3>
+                    <p>Marcel Proust</p>
+                    <span class="duration"><i class="fas fa-clock"></i> 12 soat</span>
+                </div>
+                <div class="audio-card">
+                    <div class="audio-icon"><i class="fas fa-headphones"></i></div>
+                    <h3>O'g'il bolalar</h3>
+                    <p>Ernest Hemingway</p>
+                    <span class="duration"><i class="fas fa-clock"></i> 8 soat</span>
+                </div>
+                <div class="audio-card">
+                    <div class="audio-icon"><i class="fas fa-headphones"></i></div>
+                    <h3>1984</h3>
+                    <p>George Orwell</p>
+                    <span class="duration"><i class="fas fa-clock"></i> 11 soat</span>
+                </div>
+                <div class="audio-card">
+                    <div class="audio-icon"><i class="fas fa-headphones"></i></div>
+                    <h3>Alkimyogar</h3>
+                    <p>Paulo Koeljo</p>
+                    <span class="duration"><i class="fas fa-clock"></i> 4 soat</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="authors">
+            <h2>Mashhur mualliflar</h2>
+            <div class="author-grid">
+                <div class="author-card">
+                    <img src="https://picsum.photos/100/100?random=10" alt="Author">
+                    <h3>Abdulla Qodiriy</h3>
+                    <p>12 kitob</p>
+                </div>
+                <div class="author-card">
+                    <img src="https://picsum.photos/100/100?random=11" alt="Author">
+                    <h3>Chingiz Aytmatov</h3>
+                    <p>15 kitob</p>
+                </div>
+                <div class="author-card">
+                    <img src="https://picsum.photos/100/100?random=12" alt="Author">
+                    <h3>Pir Pir</h3>
+                    <p>8 kitob</p>
+                </div>
+                <div class="author-card">
+                    <img src="https://picsum.photos/100/100?random=13" alt="Author">
+                    <h3>Said Ahmad</h3>
+                    <p>10 kitob</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-book-open"></i> Kitobxon</h3>
+                <p>Har kim uchun kitob.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Havolalar</h4>
+                <ul>
+                    <li><a href="#">Biz haqimizda</a></li>
+                    <li><a href="#">Kitoblar</a></li>
+                    <li><a href="#">Aloqa</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Bog'lanish</h4>
+                <p><i class="fas fa-envelope"></i> info@kitobxon.uz</p>
+            </div>
+        </div>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kitobxon. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+</body>
+</html>
